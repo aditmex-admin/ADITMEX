@@ -17,7 +17,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aditmex.com.mx"),
+  metadataBase: new URL("https://www.aditmex.com.mx"),
   title: "ADITMEX",
   description: "ADITMEX S. de R.L. — Distribuidora de materias primas en México.",
 };

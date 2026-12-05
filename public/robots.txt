@@ -5,4 +5,4 @@ Allow: /
 Allow: /api/contact
 Disallow: /api/
 
-Sitemap: https://aditmex.com.mx/sitemap.xml
+Sitemap: https://www.aditmex.com.mx/sitemap.xml
