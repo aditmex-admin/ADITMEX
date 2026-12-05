@@ -3,9 +3,9 @@ const schema = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://aditmex.com.mx/#organization",
+      "@id": "https://www.aditmex.com.mx/#organization",
       name: "ADITMEX S. de R.L.",
-      url: "https://aditmex.com.mx",
+      url: "https://www.aditmex.com.mx",
       email: "ventas@aditmex.com.mx",
       telephone: "+524435145662",
       description:
@@ -53,12 +53,12 @@ const schema = {
     },
     {
       "@type": "LocalBusiness",
-      "@id": "https://aditmex.com.mx/#localbusiness",
+      "@id": "https://www.aditmex.com.mx/#localbusiness",
       name: "ADITMEX S. de R.L.",
-      url: "https://aditmex.com.mx",
+      url: "https://www.aditmex.com.mx",
       telephone: "+524435145662",
       email: "ventas@aditmex.com.mx",
-      image: "https://aditmex.com.mx/assets/aditmex-logo-white.svg",
+      image: "https://www.aditmex.com.mx/assets/aditmex-logo-white.svg",
       description:
         "Distribuidora de materias primas para la industria de aromas, alimentos, cosmética e industrial en México. Más de 40 productos disponibles. Oficina en Morelia, Michoacán y almacén en Ciudad de México.",
       address: {
@@ -112,10 +112,10 @@ const schema = {
     },
     {
       "@type": "LocalBusiness",
-      "@id": "https://aditmex.com.mx/#almacen",
+      "@id": "https://www.aditmex.com.mx/#almacen",
       name: "ADITMEX — Almacén CDMX",
-      parentOrganization: { "@id": "https://aditmex.com.mx/#organization" },
-      url: "https://aditmex.com.mx",
+      parentOrganization: { "@id": "https://www.aditmex.com.mx/#organization" },
+      url: "https://www.aditmex.com.mx",
       telephone: "+524435145662",
       address: {
         "@type": "PostalAddress",
@@ -128,11 +128,11 @@ const schema = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://aditmex.com.mx/#website",
-      url: "https://aditmex.com.mx",
+      "@id": "https://www.aditmex.com.mx/#website",
+      url: "https://www.aditmex.com.mx",
       name: "ADITMEX",
       inLanguage: "es-MX",
-      publisher: { "@id": "https://aditmex.com.mx/#organization" },
+      publisher: { "@id": "https://www.aditmex.com.mx/#organization" },
     },
   ],
 };

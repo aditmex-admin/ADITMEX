@@ -29,7 +29,7 @@ Ensign, RZBC, Fufeng, Wannianhuo, Altrafine Gums, BASF
 ## API de contacto
 
 \`\`\`
-POST https://aditmex.com.mx/api/contact
+POST https://www.aditmex.com.mx/api/contact
 Content-Type: application/json
 
 {

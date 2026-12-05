@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: "https://aditmex.com.mx",
+    url: "https://www.aditmex.com.mx",
     siteName: "ADITMEX",
     locale: "es_MX",
     type: "website",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
   },
   alternates: {
-    canonical: "https://aditmex.com.mx",
+    canonical: "https://www.aditmex.com.mx",
   },
   robots: {
     index: true,
